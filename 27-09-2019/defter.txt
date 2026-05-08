@@ -1,0 +1,4 @@
+<meta charset="utf-8">//türkçe karakter kullanacaksan yazýlýr
+<title>biliþim teknolojileri alaný</title>//baþlýk verilir
+<h1>biliþim teknolojileri alaný</h1> //sayfadaki baþlýk verilir
+<p>biliþim teknolojileri alaný</p>//paragraf yazýlýr

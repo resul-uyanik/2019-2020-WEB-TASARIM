@@ -1,0 +1,25 @@
+# İşletim sistemi dosyaları
+Thumbs.db
+.DS_Store
+
+# IDE ve Editör dosyaları
+.vscode/
+.idea/
+
+# Varsa bağımlılıklar
+node_modules/
+
+# Medya ve Sıkıştırılmış Dosyalar
+*.rar
+*.mp4
+*.wmv
+*.mp3
+*.psd
+
+# FontAwesome gereksiz dosyalar
+fontawesome-free-5.12.0-web/svgs/
+fontawesome-free-5.12.0-web/js/
+fontawesome-free-5.12.0-web/less/
+fontawesome-free-5.12.0-web/scss/
+fontawesome-free-5.12.0-web/metadata/
+fontawesome-free-5.12.0-web/sprites/

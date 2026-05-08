@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8">
+	<title>Margin</title>
+	<style>	
+		
+		body{
+			margin: 0;color: white;
+		}	
+		.box{
+			width: 100px;
+			height: 100px;			
+			margin-right: 20px;
+		}		
+		#first{
+			background: red;	
+			margin-top: 50px;
+		}
+		#second{
+			background: blue;	
+			margin-top: 100px;
+			margin: auto;
+		}
+		#third{
+			background: green;
+			margin-top: 150px;
+		}
+		
+		span{
+			background: red;
+			margin: 50px;
+			display: inline-block;
+		}
+		 
+	</style>
+</head>
+<body>	
+	
+	<div class="box" id="first">box 1 <br>width: 100px;
+			height: 100px;<br>Yukarıdan 20px</div>
+	<div class="box" id="second">box 2 <br>width: 100px;
+			height: 100px;<br>üstten 50px</div>
+	<div class="box" id="third">box 3<br>width: 100px;
+			height: 100px;<br>üsten 150px</div>	
+	
+	
+	<span>text 1</span>
+	<span>text 2</span>
+	<span>text 3</span>
+   <p style="color: blueviolet"> text yazıları -span - yanyana 50px boşluk</p>
+	
+</body>
+</html>

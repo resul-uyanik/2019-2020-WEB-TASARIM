@@ -1,0 +1,10 @@
+.bicim1{
+    color:blue;
+    font-size:20pt;
+    font-weight:bold;
+}
+.bicim2{
+    color:hotpink;
+    padding: 60px;/* HTML Elementinin kenarlarının içinde boşluk */
+    word-spacing: 15px;/* Kelimeler arasındaki boşuk bırakma */
+}

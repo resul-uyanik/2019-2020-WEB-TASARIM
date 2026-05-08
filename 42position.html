@@ -1,0 +1,55 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8">
+	<title>Positioning</title>
+	<style>	
+		.box{
+			width: 120px;
+			height: 120px;
+		}		
+		.mbox{
+			width: 30px;
+			height: 30px;
+			background: yellow;
+			position: absolute;
+			top: 50px;
+			left: 50px;
+		}
+		
+		#first{
+			background: red;
+			width: 100%;
+			
+			position: sticky;
+			top: 50px;
+		}
+		#second{
+			background: blue;	
+			position: relative;
+		}
+		#third{
+			background: green;
+			position: fixed;
+			bottom: 0;
+			right: 0;
+		}
+		 
+	</style>
+</head>
+<body>	
+<div class="box" id="first">box 1</div>
+<p><bold>KOCAELİ</bold>,I. Dünya Savaşı’nın getirdiği yıkımlar sonucu önemini bir süre yitiren ve sırasıyla önce İngilizler (6 Temmuz 1920) ardından Yunanlılar (28 Nisan 1921) tarafından işgal edilen Kocaeli, 28 Haziran 1921 de Türk Orduları tarafından işgalden kurtarıldı. Kocaeli’nin Başiskele, Darıca, Dilovası, Çayırova, İzmit, Derince, Gebze, Gölcük, Karamürsel, Kandıra, Kartepe ve Körfez olmak üzere toplam on iki ilçesi bulunmaktadır. Kocaeli, Cumhuriyetle birlikte özellikle sanayileşme alanında en hızlı gelişen illerimizden birisi olmuştur. Bunun başlıca nedeni İstanbul’a yakınlığı ve ulaşım imkânlarının çeşitliliğidir.<p> 1934 yılında İzmit'te ilk kağıt üretim tesisi olan İzmit Kağıt Fabrikası açılırken, bunu 1944’te ikinci selüloz ve Kağıt Fabrikası takip etmiş, SEKA tesisleri 1954, 1957 ve 1959’da genişletilmiştir. Böylece günümüze kadar devam eden hızlı bir sanayileşme ile Kocaeli, Türkiye’nin ileri düzeyde sanayi bölgesi durumuna gelmiştir. Ayrıca Kocaeli ile ilgili önemli bir bilgi de, 30 derece meridyeni Köseköy’deki otoyol kavşağı köprüsünün bulunduğu yerde olduğundan tüm Türkiye saatlerini Kocaeli’ne göre ayarlamaktadır.</p>
+
+	
+	
+	<div class="box" id="second">
+		<div class="mbox"></div>	
+	</div>
+	<div class="box" id="third">box 3</div>	
+	
+	<div style="height: 2000px;"></div>
+	
+</body>
+</html>

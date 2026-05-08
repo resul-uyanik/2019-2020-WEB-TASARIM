@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+<title>Web Tasarım ve Prog Div</title>
+
+<style type="text/css">
+
+#anaKatman{	
+	width: 1000px;	
+	margin:auto;
+}
+
+#ustKatman {
+	color: #060;
+	background-color: #9F6;
+	width: 998px;
+	margin-top: 5px;	
+	margin-bottom: 5px;
+	padding-top: 20px;
+	padding-bottom: 20px;
+	border: 1px solid #000;
+	text-align: center;
+}
+
+#solKatman {
+	font-weight: bold;
+	color: #03F;
+	background-color: #0CC;
+	padding: 5px;
+	float: left;
+	height: 400px;
+	width: 183px;
+	margin-top: 5px;
+	margin-right: 5px;
+	margin-bottom: 5px;	
+	border: 1px solid #000;
+}
+
+#ortaKatman {
+	background-color: #FF9;
+	margin: 5px;
+	padding: 5px;
+	float: left;
+	height: 400px;
+	width: 378px;
+	border: 1px solid #000;
+}
+#sagKatman {
+	background-color: #FF9;
+	padding: 5px;
+	float: left;
+	height: 400px;
+	width: 383px;
+	border: 1px solid #000;
+	margin-top: 5px;
+	margin-right: 0px;
+	margin-bottom: 5px;
+	margin-left: 5px;
+}
+.clear {
+	clear: both;
+}
+
+#altKatman {
+	color: #060;
+	background-color: #9F6;
+	width: 998px;
+	margin-top: 5px;
+	margin-right: 0px;
+	margin-bottom: 5px;
+	margin-left: 0px;
+	padding-top: 5px;
+	padding-right: 0px;
+	padding-bottom: 5px;
+	padding-left: 0px;
+	border: 1px solid #000;
+	text-align: center;
+}
+</style>
+
+</head>
+
+<body>
+
+<div id="anaKatman">
+
+<div id="ustKatman">
+  <h1>Başlık</h1>
+  <p>Anakatmanın toplam genişliği 1000px</p>
+</div>
+
+<div id="solKatman">
+  <p>Sol Menu</p>
+  <p>sol - sağ boşluk ve kenarlıklar:</p>
+  <p>border: 1+1</p>
+  <p>margin: 0+5</p>
+  <p>padding: 5+5</p>
+  <p>width : 183</p>
+  <p>toplam kapladığı yer:200px</p>
+</div>
+
+<div id="ortaKatman">
+  <p>İçerik 1</p>
+  <p>sol - sağ boşluk ve kenarlıklar:</p>
+  <p>border: 1+1</p>
+  <p>margin: 5+5</p>
+  <p>padding: 5+5</p>
+  <p>width : 378</p>
+  <p>toplam kapladığı yer:400px</p>
+</div>
+
+<div id="sagKatman">
+  <p>İçerik 2</p>
+  <p>sol - sağ boşluk ve kenarlıklar:</p>
+  <p>border: 1+1</p>
+  <p>margin: 5+0</p>
+  <p>padding: 5+5</p>
+  <p>width : 383</p>
+  <p>toplam kapladığı yer:400px</p>
+</div>
+
+<div class="clear"></div> 
+
+<div id="altKatman">sol - orta ve sağ katmanların toplam kapladığı yer 1000px, anakatmanın genişliği ile aynı, o halde sorun yok..</div>
+
+</div>
+
+</body>
+</html>

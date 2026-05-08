@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html>
+    
+    <head>
+        <meta charset="utf-8">
+        <title>Efect</title>
+        <style>
+            body{background-color: aqua;}
+            .efekt{
+                width: 150px;
+                height: 150px;
+                background-color: aquamarine;
+                transition: width 5s,height 6s,background 7s;
+                    /* transition;işlemin gerçekleşme süresi     */
+            }
+            .efekt:hover{   /*    hover;mouse üzerine geldiğinde*/
+                width: 400px;
+                height: 450px;
+                background-color: darkblue;             
+            }
+            .efekt2{
+                width:100px;
+                height: 100px;
+                background-color: hotpink;
+                margin: 70px;
+                transition:transform 10s,width 5s,height 6s,background 7s;
+                
+                
+            }  
+            .efekt2:hover{
+                width:200px;
+                height: 200px;
+                background-color: maroon;
+                transform: rotate(4200deg);               
+            } 
+            .efekt3{
+                width:200px;
+                height: 200px;
+                background-color: maroon;
+                color: whitesmoke;
+                transform: skewY(20deg);
+                transition:transform 5s,width 5s,height 5s,background 5s;
+            }  
+             .efekt3:hover{
+                width:150px;
+                height: 150px;
+                background-color: whitesmoke;
+                color: maroon;
+                transform: rotate(20deg);               
+            } 
+        </style>
+    </head>
+    <body>
+        <div class="efekt"></div>
+        <div class="efekt2"></div>
+        <div class="efekt3">Sabancı MTAL</div>
+    </body>
+</html>

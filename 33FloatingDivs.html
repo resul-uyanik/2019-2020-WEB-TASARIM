@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8">
+	<title>Floating Divs</title>
+	<style>
+        #bastakikutu{background: gray;}
+        .kutu{width: 170px;height: 170px;margin: 5px;}
+        #bir{background: red;float: right;}
+        #iki{background: blue;float: right;}
+        #uc{background: green;float: right;}
+        
+        .tamkutu:after{
+			content: "";
+			display: block;
+			clear: both;
+		}
+         p:before{
+			content: " - deneme";
+			display: block;
+		}
+        
+
+	</style>
+</head>
+<body>
+    <div id="bastakikutu" class="tamkutu">
+    <div id="bir" class="kutu"></div>
+    <div id="iki" class="kutu"></div>
+    <div id="uc" class="kutu"></div>
+        </div>
+    <p>Sabancı MTAL</p>
+
+</body>
+</html>

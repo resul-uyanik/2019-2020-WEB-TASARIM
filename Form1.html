@@ -1,0 +1,50 @@
+<!DOCTYPE HTML>
+<html>
+    <head>
+        <meta charset="utf-8">
+        <title>Form Etiketleri</title>
+    </head>
+<body>
+    <form>
+    <p>Adınız ....: <input type="text" name="ad" required></p>
+    <p>Soyadınız..: <input type="text" name="soyad" required></p>
+    <p>Cinsiyet : <input type="radio" name="Cinsiyet">Erkek
+                  <input type="radio" name="Cinsiyet">Kadın</p>
+    
+    <p>E-Posta: <input type="email" name="mail" placeholder="Lütfen Mail Adresinizi Yazınız"></p>
+     
+        <p>Hobilerinizi seçinzi......: </p>
+        <p> Sinema<input type="checkbox" name="hobi">
+            Spor<input type="checkbox" name="hobi">
+            Kitap Okuma<input type="checkbox" name="hobi">
+            Seyehat<input type="checkbox" name="hobi">
+    </p>
+           <p>Yaşadığınız Şehri Seçiniz:
+        <select name="sehir">
+            <option>Kocaeli</option>
+            <option>Sakarya</option>
+            <option>İstanbul</option>
+            <option>Düzce</option>
+            <option>Yalova</option>
+            <option>Bursa</option>
+        </select>
+        </p>
+        
+        
+        <p>Doğum Yılınızı Seçiniz:
+        <select multiple name="dogumyil">
+            <option>1995</option>
+            <option>1996</option>
+            <option>1997</option>
+            <option>1998</option>
+            <option>1999</option>
+            <option>2000</option>
+        </select>
+        </p>
+         <p>Şifre:<input type="password" maxlength="8"></p> 
+        
+    <input type="submit" value="Gönder">
+    <input type="reset" value="Temizle"> 
+    </form>
+</body>
+</html>

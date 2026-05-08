@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8">
+	<title>Floating Images</title>
+	<style>
+        body{font-size: 25pt;}
+        p{border: 2px solid gray; padding:50px;}
+        img{
+            width: 200px;
+           margin-right: 20px;/*HTML elementinin çevresi ile ona komşu başka bir HTML         elementi arasında belirtilen miktarda genişletip boşluk yaratır. Bu           boşluk kenarlığın dışında olacağı için dış kenarlık diyoruz.*/
+            float: right;  /*  CSS float özelliği web sayfalarında konumlandırma ve düzen için kullanılır. */
+        }
+        .temizle{
+            overflow: auto;/*  Overflow (taşma) özelliği, içerik öğesinin kutusundan taşması durumunda ne olacağını belirtir. Bu özellik, bir öğenin içeriği belirli bir alana sığmayacak kadar büyük olduğunda içeriği kırpıp kırmayacağınızı veya kaydırma çubukları ekleyip eklenmeyeceğini belirtir.*/
+        }
+
+	</style>
+</head>
+<body>
+    <p>Okulumuz Sabancı MTAL İzmit içesi Alikahya beldesinde 1993 yılında Mlli Eğitim Bakanlığı ie yapılan protokol çerçevesinde özel proje olarak temeli atılmıştır. 10000 metrekare arsa alanı üzerine 4 katlı olarak inşa edilmiş 3500 metrekare kapalı alanı mevuttur.</p>
+    <p class="temizle"><img src="barni.jpg" alt="">Okulumuzda bilişim teknolojileri alanı ve elektrik elektronik teknolojileri alanı olmak üzere 2 bölüm vardır.Okulumuzda 17 derslik, 15 Atelye ve 4 laboratuvar vardır.Ayrıca konferans salonu, spor salonu, kütüphane, öğrenci kantini ve yemekhanesi bulunmaktadır.Okulumuzda yabancı dil olarak İngilizce dersi okutulmaktadır.</p>
+
+</body>
+</html>
